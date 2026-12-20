@@ -15,9 +15,24 @@
 ```yaml
 name: Adam Wickwire
 day_job: Executive Operations Coordinator
-side_quests: Sports analytics, trading systems, golf data
+building: bayesRatings, sports models and data tools, golf yardage books
+trading: MES and equity futures
 philosophy: Build practical tools that solve real problems
 ```
+
+---
+
+## 🚀 Projects
+
+| Project | What it is |
+|:---|:---|
+| [bayesRatings](https://bayesratings.com) | Daily Bayesian team ratings and game forecasts for MLB, NBA, NFL and NHL |
+| [bayesratings-models](https://github.com/WalrusQuant/bayesratings-models) | Open-source models and data pipeline behind bayesRatings |
+| [sports-leader-mcp](https://github.com/WalrusQuant/sports-leader-mcp) | Free MCP server for live sports data across 17 sports and 139 leagues |
+| [sportsleader-data](https://github.com/WalrusQuant/sportsleader-data) | Open sports data sets as Parquet, rebuilt nightly |
+| [sports-analytic-skills](https://github.com/WalrusQuant/sports-analytic-skills) | Agent skills for sports modeling: validation, leakage control, honest evaluation |
+| [sports-modeling-course](https://github.com/WalrusQuant/sports-modeling-course) | Interactive sports modeling course in marimo |
+| [pgatourPY](https://github.com/WalrusQuant/pgatourPY) / [pgatouR](https://github.com/WalrusQuant/pgatouR) | Python and R clients for the PGA Tour API |
 
 ---
 
@@ -27,8 +42,8 @@ philosophy: Build practical tools that solve real problems
 
 | Domain | Tools |
 |:---|:---|
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=flat-square&logo=tradingview&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) |
-| **Specialties** | `Sports Analytics` · `Trading Systems` · `API Integration` · `Data Automation` · `Profitability dashboards` · `Pricing models` · `Data pipelines` · `Analytics tools` · `Automation workflows` |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) |
+| **Specialties** | `Sports Analytics` · `Bayesian Models` · `Data Pipelines` · `MCP Servers` · `Golf Data` · `Futures Trading` · `AI Agents` |
 
 </div>
 
@@ -41,8 +56,8 @@ philosophy: Build practical tools that solve real problems
 | Category | Interests |
 |:---|:---|
 | **Markets** | `Futures Trading` · `Trading Systems` · `Technical Analysis` |
-| **Sports** | `Sports Analytics` · `Sports Betting` · `Golf` |
-| **Tech** | `Machine Learning` · `AI / LLM Integration` · `Full-Stack Development` |
+| **Sports** | `Sports Analytics` · `Sports Modeling` · `Golf` |
+| **Tech** | `Machine Learning` · `AI / LLM Integration` · `Agent Tools` |
 
 </div>
 
