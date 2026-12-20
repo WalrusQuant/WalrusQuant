@@ -63,7 +63,7 @@ philosophy: Build practical tools that solve real problems
 <div align="center">
 
 [![Website](https://img.shields.io/badge/adamwickwire.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff)](https://adamwickwire.com)
-[![X](https://img.shields.io/badge/@WalrusQaunt-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3)](https://x.com/WalrusQaunt)
+[![X](https://img.shields.io/badge/@WalrusQaunt-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3)](https://x.com/WalrusQuant)
 
 </div>
 
